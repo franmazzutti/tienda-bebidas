@@ -1,0 +1,13 @@
+# Copiar este archivo como application-local.properties y poner valores propios.
+# Ese archivo esta en el .gitignore: las credenciales nunca se commitean.
+
+# Clave con la que se firman los tokens JWT. Generar una nueva con:
+#   openssl rand -hex 96
+application.security.jwt.secretKey=PONER_UNA_CLAVE_PROPIA_ACA
+
+# Password del usuario admin que se crea al arrancar por primera vez
+application.admin.password=PONER_UN_PASSWORD_ACA
+
+# Opcionales, solo si tu MySQL local no es root/root
+#DB_USER=root
+#DB_PASSWORD=root

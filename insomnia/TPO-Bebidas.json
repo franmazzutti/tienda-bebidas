@@ -551,7 +551,7 @@
       ],
       "body": {
         "mimeType": "application/json",
-        "text": "{\n  \"email\": \"admin@bebidas.com\",\n  \"password\": \"admin123\"\n}"
+        "text": "{\n  \"email\": \"admin@bebidas.com\",\n  \"password\": \"TU_PASSWORD_DE_ADMIN\"\n}"
       },
       "metaSortKey": 2120
     },

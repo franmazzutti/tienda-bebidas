@@ -8,6 +8,9 @@ Thumbs.db
 .idea/
 *.iml
 
+# Credenciales locales (nunca van al repo)
+application-local.properties
+
 # Herramientas
 .qodo/
 
